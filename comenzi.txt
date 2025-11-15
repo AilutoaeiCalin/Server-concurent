@@ -1,0 +1,7 @@
+Client PID 24518: login : Kapa
+Client PID 24535: login : Admin
+Client PID 24547: login : Balta
+Client PID 24535: get-logged-users
+Client PID 24535: get-proc-info : 2
+Client PID 24535: logout
+Client PID 24535: quit
